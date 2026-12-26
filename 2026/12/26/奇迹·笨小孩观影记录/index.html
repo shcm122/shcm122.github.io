@@ -1,0 +1,210 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0,viewport-fit=cover"><title>奇迹·笨小孩观影记录 | 劳动教育课程博客</title><meta name="author" content="苏黄聪美"><meta name="copyright" content="苏黄聪美"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#ffffff"><meta name="description" content="《奇迹·笨小孩》观影记录《奇迹·笨小孩》中，景浩的「奇迹小队」无定金、无厂房，要在四个月内拆解残次手机、回收零件且良品率达 85%。这组条件把「劳动的类型与边界」摆上台面。能被自动化替代的，是重复、标准化的操作：拧螺丝、分离外壳、排线初检、元件分类与计数。拆解机械臂配合机器视觉与传送带即可完成，稳定性和耐疲劳度更高。景浩先把拆解动作拍照、画图、写成操作要点再教给工人，这一步「把经验变成标准流程」，">
+<meta property="og:type" content="article">
+<meta property="og:title" content="奇迹·笨小孩观影记录">
+<meta property="og:url" content="http://shcm122.github.io/2026/12/26/%E5%A5%87%E8%BF%B9%C2%B7%E7%AC%A8%E5%B0%8F%E5%AD%A9%E8%A7%82%E5%BD%B1%E8%AE%B0%E5%BD%95/index.html">
+<meta property="og:site_name" content="劳动教育课程博客">
+<meta property="og:description" content="《奇迹·笨小孩》观影记录《奇迹·笨小孩》中，景浩的「奇迹小队」无定金、无厂房，要在四个月内拆解残次手机、回收零件且良品率达 85%。这组条件把「劳动的类型与边界」摆上台面。能被自动化替代的，是重复、标准化的操作：拧螺丝、分离外壳、排线初检、元件分类与计数。拆解机械臂配合机器视觉与传送带即可完成，稳定性和耐疲劳度更高。景浩先把拆解动作拍照、画图、写成操作要点再教给工人，这一步「把经验变成标准流程」，">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="http://shcm122.github.io/img/cover1.jpg">
+<meta property="article:published_time" content="2026-12-26T10:00:55.000Z">
+<meta property="article:modified_time" content="2026-12-26T14:46:46.670Z">
+<meta property="article:author" content="苏黄聪美">
+<meta property="article:tag" content="劳动教育, Python, Linux">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="http://shcm122.github.io/img/cover1.jpg"><script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "奇迹·笨小孩观影记录",
+  "url": "http://shcm122.github.io/2026/12/26/%E5%A5%87%E8%BF%B9%C2%B7%E7%AC%A8%E5%B0%8F%E5%AD%A9%E8%A7%82%E5%BD%B1%E8%AE%B0%E5%BD%95/",
+  "image": "http://shcm122.github.io/img/cover1.jpg",
+  "datePublished": "2026-12-26T10:00:55.000Z",
+  "dateModified": "2026-12-26T14:46:46.670Z",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "苏黄聪美",
+      "url": "http://shcm122.github.io"
+    }
+  ]
+}</script><link rel="shortcut icon" href="/img/favicon.png"><link rel="canonical" href="http://shcm122.github.io/2026/12/26/%E5%A5%87%E8%BF%B9%C2%B7%E7%AC%A8%E5%B0%8F%E5%AD%A9%E8%A7%82%E5%BD%B1%E8%AE%B0%E5%BD%95/index.html"><link rel="preconnect" href="//cdn.jsdelivr.net"/><link rel="preconnect" href="//busuanzi.ibruce.info"/><link rel="stylesheet" href="/css/index.css?v=5.7.3"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.3.1/css/all.min.css"><script>
+    (() => {
+      
+    const saveToLocal = {
+      set: (key, value, ttl) => {
+        try {
+          const data = { value }
+
+          if (ttl != null) {
+            data.expiry = Date.now() + ttl * 86400000
+          }
+
+          localStorage.setItem(key, JSON.stringify(data))
+        } catch (e) {
+          console.error(e)
+        }
+      },
+      get: key => {
+        const itemStr = localStorage.getItem(key)
+        if (!itemStr) return
+
+        try {
+          const data = JSON.parse(itemStr)
+
+          if (data.expiry && Date.now() > data.expiry) {
+            localStorage.removeItem(key)
+            return
+          }
+
+          return data.value
+        } catch {
+          localStorage.removeItem(key)
+        }
+      }
+    }
+
+    const scriptCache = new Map()
+    const cssCache = new Map()
+    window.btf = {
+      saveToLocal,
+      getScript: (url, attr = {}) => {
+        if (scriptCache.has(url)) {
+          return scriptCache.get(url)
+        }
+
+        const promise = new Promise((resolve, reject) => {
+          const script = document.createElement('script')
+
+          script.src = url
+          script.async = true
+
+          for (const key in attr) {
+            script.setAttribute(key, attr[key])
+          }
+
+          script.onload = resolve
+          script.onerror = reject
+
+          document.head.appendChild(script)
+        })
+
+        scriptCache.set(url, promise)
+
+        return promise
+      },
+      getCSS: (url, id) => {
+        if (cssCache.has(url)) {
+          return cssCache.get(url)
+        }
+
+        const promise = new Promise((resolve, reject) => {
+          const link = document.createElement('link')
+
+          link.rel = 'stylesheet'
+          link.href = url
+
+          if (id) {
+            link.id = id
+          }
+
+          link.onload = resolve
+          link.onerror = reject
+
+          document.head.appendChild(link)
+        })
+
+        cssCache.set(url, promise)
+
+        return promise
+      },
+      addGlobalFn: (key, fn, name = false, parent = window) => {
+        if (!false && key.startsWith('pjax')) return
+        const globalFn = parent.globalFn || {}
+        globalFn[key] = globalFn[key] || {}
+        globalFn[key][name || Object.keys(globalFn[key]).length] = fn
+        parent.globalFn = globalFn
+      }
+    }
+  
+      
+      const metaThemeColor = document.querySelector('meta[name="theme-color"]')
+      const activateDarkMode = () => {
+        document.documentElement.dataset.theme = 'dark'
+        if (metaThemeColor !== null) {
+          metaThemeColor.setAttribute('content', 'undefined')
+        }
+      }
+      const activateLightMode = () => {
+        document.documentElement.dataset.theme = 'light'
+        if (metaThemeColor !== null) {
+          metaThemeColor.setAttribute('content', 'undefined')
+        }
+      }
+
+      btf.activateDarkMode = activateDarkMode
+      btf.activateLightMode = activateLightMode
+
+      const theme = saveToLocal.get('theme')
+    
+          theme === 'dark' ? activateDarkMode() : theme === 'light' ? activateLightMode() : null
+        
+      
+      const asideStatus = saveToLocal.get('aside-status')
+      if (asideStatus !== undefined) {
+        document.documentElement.classList.toggle('hide-aside', asideStatus === 'hide')
+      }
+    
+      
+    const detectApple = () => {
+      if (/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)) {
+        document.documentElement.classList.add('apple')
+      }
+    }
+    detectApple()
+  
+    })()
+  </script><script>const GLOBAL_CONFIG = {
+  root: '/',
+  algolia: undefined,
+  localSearch: undefined,
+  translate: undefined,
+  highlight: {"plugin":"highlight.js","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":false,"highlightFullpage":false,"highlightMacStyle":false},
+  copy: {
+    success: '复制成功',
+    error: '复制失败',
+    noSupport: '浏览器不支持'
+  },
+  relativeDate: {
+    homepage: false,
+    post: false
+  },
+  runtime: '',
+  dateSuffix: {
+    just: '刚刚',
+    min: '分钟前',
+    hour: '小时前',
+    day: '天前',
+    month: '个月前'
+  },
+  copyright: undefined,
+  lightbox: 'null',
+  Snackbar: undefined,
+  infinitegrid: {
+    js: 'https://cdn.jsdelivr.net/npm/@egjs/infinitegrid@4.13.1/dist/infinitegrid.min.js',
+    buttonText: '加载更多',
+    errorText: '画廊加载失败'
+  },
+  isPhotoFigcaption: false,
+  islazyloadPlugin: false,
+  isAnchor: false,
+  percent: {
+    toc: true,
+    rightside: false,
+  },
+  autoDarkmode: false
+}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
+  title: '奇迹·笨小孩观影记录',
+  isHighlightShrink: false,
+  isToc: false,
+  pageType: 'post'
+}</script><meta name="generator" content="Hexo 8.1.2"></head><body><div class="post" id="body-wrap"><header class="post-bg" id="page-header" style="background-image: url(/img/cover1.jpg);"><nav id="nav"><span id="blog-info"><a class="nav-site-title" href="/"><span class="site-name">劳动教育课程博客</span></a><a class="nav-page-title" href="/"><span class="site-name">奇迹·笨小孩观影记录</span><span class="site-name"><i class="fa-solid fa-circle-arrow-left"></i><span>  返回首页</span></span></a></span><div id="menus"></div></nav><div id="post-info"><h1 class="post-title">奇迹·笨小孩观影记录</h1><div id="post-meta"><div class="meta-firstline"><span class="post-meta-date"><i class="far fa-calendar-alt fa-fw post-meta-icon"></i><span class="post-meta-label">发表于</span><time class="post-meta-date-created" datetime="2026-12-26T10:00:55.000Z" title="发表于 2026-12-26 18:00:55">2026-12-26</time><span class="post-meta-separator">|</span><i class="fas fa-history fa-fw post-meta-icon"></i><span class="post-meta-label">更新于</span><time class="post-meta-date-updated" datetime="2026-12-26T14:46:46.670Z" title="更新于 2026-12-26 22:46:46">2026-12-26</time></span></div><div class="meta-secondline"><span class="post-meta-separator">|</span><span class="post-meta-pv-cv" id="" data-flag-title=""><i class="far fa-eye fa-fw post-meta-icon"></i><span class="post-meta-label">浏览量:</span><span id="busuanzi_value_page_pv"><i class="fa-solid fa-spinner fa-spin"></i></span></span></div></div></div></header><main class="layout" id="content-inner"><div id="post"><article class="container post-content" id="article-container"><p>《奇迹·笨小孩》观影记录<br>《奇迹·笨小孩》中，景浩的「奇迹小队」无定金、无厂房，要在四个月内拆解残次手机、回收零件且良品率达 85%。这组条件把「劳动的类型与边界」摆上台面。<br>能被自动化替代的，是重复、标准化的操作：拧螺丝、分离外壳、排线初检、元件分类与计数。拆解机械臂配合机器视觉与传送带即可完成，稳定性和耐疲劳度更高。景浩先把拆解动作拍照、画图、写成操作要点再教给工人，这一步「把经验变成标准流程」，正是自动化能够介入的前提。<br>难以替代的，是依赖判断与协作的环节：主板故障定位与无损拆解靠万用表测量、热风枪控温和手上力道，汪春梅的细致、钟伟的精密手艺都不是固定程序能覆盖的；与厂方谈判、用检测报告证明良品率需要沟通；台风毁棚、零件被盗、手指受伤、厂房被清退后搬回家继续干，更依赖临场应变与团队信任。<br>片中劳动分为三类：搬货、高楼擦窗是体力劳动；维修、拆解与制定流程是技术技能劳动；景浩押上全部身家、承担无定金风险并统筹生产，则是组织决策与承担风险的劳动。<br>联系专业，我用 Python 写数据清洗脚本，把去重、缺失值填充、异常过滤交给程序，正是在替代重复劳动；但「0 分算不算伪缺失」仍要人判断，规则写错，自动化会成倍放大错误。景浩的「奇迹」不在努力本身，而在把零散手艺沉淀为可复制流程，并用责任心与信任凝聚团队。看不见的判断、担当与协作，才是自动化最难替代的劳动价值。</p>
+</article><div class="post-copyright"><div class="post-copyright__author"><span class="post-copyright-meta"><i class="fas fa-circle-user fa-fw"></i>文章作者: </span><span class="post-copyright-info"><a href="http://shcm122.github.io">苏黄聪美</a></span></div><div class="post-copyright__type"><span class="post-copyright-meta"><i class="fas fa-square-arrow-up-right fa-fw"></i>文章链接: </span><span class="post-copyright-info"><a href="http://shcm122.github.io/2026/12/26/%E5%A5%87%E8%BF%B9%C2%B7%E7%AC%A8%E5%B0%8F%E5%AD%A9%E8%A7%82%E5%BD%B1%E8%AE%B0%E5%BD%95/">http://shcm122.github.io/2026/12/26/%E5%A5%87%E8%BF%B9%C2%B7%E7%AC%A8%E5%B0%8F%E5%AD%A9%E8%A7%82%E5%BD%B1%E8%AE%B0%E5%BD%95/</a></span></div><div class="post-copyright__notice"><span class="post-copyright-meta"><i class="fas fa-circle-exclamation fa-fw"></i>版权声明: </span><span class="post-copyright-info">本博客所有文章除特别声明外，均采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank">CC BY-NC-SA 4.0</a> 许可协议。转载请注明来源 <a href="http://shcm122.github.io" target="_blank">劳动教育课程博客</a>！</span></div></div><div class="tag_share"><div class="post-share"><div class="social-share" data-image="/img/cover1.jpg" data-sites="facebook,x,wechat,weibo,qq"></div><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.6/sharejs/dist/css/share.min.css" media="print" onload="this.media='all'"><script src="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.6/sharejs/dist/js/social-share.min.js" defer></script></div></div><nav class="pagination-post" id="pagination"><a class="pagination-related full-width" href="/2026/12/26/%E4%B9%90%E4%B8%9A%E4%B8%AD%E5%9B%BD%C2%B7%E7%AC%AC%E4%BA%8C%E5%AD%A3%E8%A7%82%E5%BD%B1%E8%AE%B0%E5%BD%95/" title="乐业中国·第二季观影记录"><img class="cover" src="/img/cover2.jpg" onerror="onerror=null;src='/img/404.jpg'" alt="cover of previous post"><div class="info"><div class="info-1"><div class="info-item-1">上一篇</div><div class="info-item-2">乐业中国·第二季观影记录</div></div><div class="info-2"><div class="info-item-1">《乐业中国·第二季》观影记录《乐业中国·第二季》以年龄为线，记录陪诊员牛森森、野生动物保护者初雯雯、卡车夫妇、试飞员孙康宁、语言康复师赵小平与指挥家八位劳动者，构成观察「自动化边界」的对照表。能被自动化替代的，是规则明确、重复度高的环节：医院挂号缴费已转到自助机与线上系统，卡车运输的路线规划、定速巡航与调度监控多由信息系统承担，救助中心的器械消毒与数据记录也适合交给设备。这些劳动环境可控、标准清晰，交给机器效率更高、更少疏漏。难以替代的，是必须靠人现场判断与共情的部分：陪诊员牛森森不只代排队取药，更要在病人焦虑时安抚情绪、替家属理清问诊顺序；语言康复师赵小平纠正听障儿童口型、把握鼓励时机，须随孩子状态临场调整；初雯雯要判断受伤动物能否放归；试飞员孙康宁在极限状态凭经验化险为夷。这些场景没有标准答案，责任心与经验判断本身就是劳动。按三类劳动看：卡车夫妇长途奔波、牛森森穿行医院是体力劳动；试飞员、语言康复师、指挥家与轨道交通技能是技术技能劳动；自主择业经营、筹建救助中心、承担试飞风险属于组织决策与承担风险的劳动。结合《Python 程序设计》课程，我习惯把重复任务写成脚本，但这季纪录...</div></div></div></a></nav></div><div class="aside-content" id="aside-content"><div class="card-widget card-info text-center"><div class="avatar-img"><img src="/img/butterfly-icon.png" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="author-info-name">苏黄聪美</div><div class="author-info-description">我的劳动教育课程学习记录</div><div class="site-data"><a href="/archives/"><div class="headline">文章</div><div class="length-num">3</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">3</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">0</div></a></div><a id="card-info-btn" target="_blank" rel="noopener" href="https://github.com/xxxxxx"><i class="fab fa-github"></i><span>Follow Me</span></a></div><div class="card-widget card-announcement"><div class="item-headline"><i class="fas fa-bullhorn fa-shake"></i><span>公告</span></div><div class="announcement_content">This is my Blog</div></div><div class="sticky_layout"><div class="card-widget card-recent-post"><div class="item-headline"><i class="fas fa-history"></i><span>最新文章</span></div><div class="aside-list"><div class="aside-list-item"><a class="thumbnail" href="/2026/12/26/Python%20%E6%95%B0%E6%8D%AE%E6%B8%85%E6%B4%97%E5%AE%9E%E8%B7%B5%E8%AE%B0%E5%BD%95/" title="python数据清洗实践记录"><img src="/img/cover1.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="python数据清洗实践记录"/></a><div class="content"><a class="title" href="/2026/12/26/Python%20%E6%95%B0%E6%8D%AE%E6%B8%85%E6%B4%97%E5%AE%9E%E8%B7%B5%E8%AE%B0%E5%BD%95/" title="python数据清洗实践记录">python数据清洗实践记录</a><time datetime="2026-12-26T13:55:00.000Z" title="发表于 2026-12-26 21:55:00">2026-12-26</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/2026/12/26/%E4%B9%90%E4%B8%9A%E4%B8%AD%E5%9B%BD%C2%B7%E7%AC%AC%E4%BA%8C%E5%AD%A3%E8%A7%82%E5%BD%B1%E8%AE%B0%E5%BD%95/" title="乐业中国·第二季观影记录"><img src="/img/cover2.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="乐业中国·第二季观影记录"/></a><div class="content"><a class="title" href="/2026/12/26/%E4%B9%90%E4%B8%9A%E4%B8%AD%E5%9B%BD%C2%B7%E7%AC%AC%E4%BA%8C%E5%AD%A3%E8%A7%82%E5%BD%B1%E8%AE%B0%E5%BD%95/" title="乐业中国·第二季观影记录">乐业中国·第二季观影记录</a><time datetime="2026-12-26T10:01:05.000Z" title="发表于 2026-12-26 18:01:05">2026-12-26</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/2026/12/26/%E5%A5%87%E8%BF%B9%C2%B7%E7%AC%A8%E5%B0%8F%E5%AD%A9%E8%A7%82%E5%BD%B1%E8%AE%B0%E5%BD%95/" title="奇迹·笨小孩观影记录"><img src="/img/cover1.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="奇迹·笨小孩观影记录"/></a><div class="content"><a class="title" href="/2026/12/26/%E5%A5%87%E8%BF%B9%C2%B7%E7%AC%A8%E5%B0%8F%E5%AD%A9%E8%A7%82%E5%BD%B1%E8%AE%B0%E5%BD%95/" title="奇迹·笨小孩观影记录">奇迹·笨小孩观影记录</a><time datetime="2026-12-26T10:00:55.000Z" title="发表于 2026-12-26 18:00:55">2026-12-26</time></div></div></div></div></div></div></main><footer id="footer"><div class="footer-other"><div class="footer-copyright"><span class="copyright">&copy;&nbsp;2025 - 2026 By 苏黄聪美</span><span class="framework-info"><span>框架 </span><a target="_blank" rel="noopener" href="https://hexo.io">Hexo 8.1.2</a><span class="footer-separator">|</span><span>主题 </span><a target="_blank" rel="noopener" href="https://github.com/jerryc127/hexo-theme-butterfly">Butterfly 5.7.3</a></span></div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="readmode" type="button" title="阅读模式"><i class="fas fa-book-open"></i></button><button id="darkmode" type="button" title="日间和夜间模式切换"><i class="fas fa-adjust"></i></button><button id="hide-aside-btn" type="button" title="单栏和双栏切换"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="rightside-config" type="button" title="设置"><i class="fas fa-cog fa-spin"></i></button><button id="go-up" type="button" title="回到顶部"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div><script src="/js/utils.js?v=5.7.3"></script><script src="/js/main.js?v=5.7.3"></script><div class="js-pjax"></div><script async data-pjax src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script></div></body></html>
